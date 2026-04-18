@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Document</title>
+
+    <script>
+
+        function VerifyName(){
+
+            var name = document.getElementById("txtName").value;
+
+            var lblName = document.getElementById("lblName");
+
+            if(name.length==0){
+
+                lblName.innerHTML = "Name Required".fontcolor('red').fontsize(2);
+
+            } else {
+
+                if(name.length<4){
+
+                    lblName.innerHTML = "Name too short".fontcolor('red').fontsize(2);
+
+                } else {
+
+                    lblName.innerHTML = "";
+
+                }
+
+            }
+
+        }
+
+        function VerifyComments(){
+
+            var comments = document.getElementById("txtComments").value;
+
+            var lblComments = document.getElementById("lblComments");
+
+            lblComments.innerHTML = `${100-comments.length} chars remaining`.fontcolor('gold').fontsize(2);
+
+        }
+
+    </script>
+
+</head>
+
+<body>
+
+    
+
+    <dl>
+
+       <dt>User Name</dt>
+
+       <dd><input type="text" onkeyup="VerifyName()"  id="txtName"></dd>
+
+       <dd id="lblName"></dd>
+
+       <dt>Your Comments</dt>
+
+       <dd>
+
+        <textarea maxlength="100" onkeyup="VerifyComments()" rows="4" cols="40" id="txtComments"></textarea>
+
+       </dd>
+
+       <dd id="lblComments"></dd>
+
+    </dl>
+
+    <button onclick="VerifyName()">Submit</button>
+
+    
+
+</body>
+
+</html>

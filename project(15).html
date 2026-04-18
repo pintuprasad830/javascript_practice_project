@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Document</title>
+
+    <script>
+
+        function ChangeCase(){
+
+            var code = document.getElementById("txtCode").value;
+
+            document.getElementById("txtCode").value = code.toUpperCase();
+
+        }
+
+    </script>
+
+</head>
+
+<body>
+
+    <dl>
+
+        <dt>Bank Name</dt>
+
+        <dd><input type="text"></dd>
+
+        <dt>IFSC Code</dt>
+
+        <dd><input type="text" onblur="ChangeCase()" id="txtCode"></dd>
+
+    </dl>
+
+</body>
+
+</html>
+

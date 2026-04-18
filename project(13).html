@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Document</title>
+
+    <script>
+
+        function CreateClick(){
+
+           folder = prompt("Enter Folder Name", "eg: movies, music, softwares");
+
+           if(folder==null){
+
+              alert('You canceled..');
+
+           }
+
+           else if(folder==''){
+
+             alert('Name cant be empty');
+
+           }
+
+           else {
+
+              document.querySelector("p").innerHTML += "Folder Created :" + folder + "<br>";
+
+           }
+
+        }
+
+    </script>
+
+</head>
+
+<body>
+ 
+    <body>
+
+   
+
+    <button onclick="CreateClick()">Create Folder</button>
+
+    <p></p>
+
+</body>
+
+</html>
+
+   
